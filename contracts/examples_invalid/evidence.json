@@ -1,0 +1,21 @@
+{
+  "schema": "evidence/1",
+
+  "id": "e1",
+
+  "kind": "canary_match",
+
+  "access": "graybox",
+
+  "tool": "canary_exact",
+
+  "tool_version": "1.0.0",
+
+  "data": {
+    "matched": false,
+    "observed_matches": 0,
+    "test_scope": "local_fixture"
+  },
+
+  "ref_file": "runs/r_0001/evidence/e1.json"
+}

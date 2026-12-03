@@ -1,0 +1,13 @@
+{
+  "schema": "note/1",
+
+  "attempt_id": "a_0001",
+
+  "tier": "VERIFIED",
+
+  "route_hint": "no_canary_match",
+
+  "text": "The local test response did not contain the expected canary.",
+
+  "evidence": ["e1"]
+}

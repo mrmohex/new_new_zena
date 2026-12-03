@@ -1,0 +1,65 @@
+ARIA — Whale 3 M0 fresh source-baseline verification
+Evidence extract from user-provided terminal transcript, 2026-12-03.
+This is a transcription of selected output, not an independently generated raw execution log.
+
+Fresh clone: ARIA_M0_W5_Final_Check
+Source commit: 4f794eab1bb0768d0e36250694baf7c5bbcfa28e
+
+> git checkout --detach 4f794ea
+HEAD is now at 4f794ea Implement M0 B2 whitebox interface and synthetic target
+> git rev-parse HEAD
+4f794eab1bb0768d0e36250694baf7c5bbcfa28e
+> git status --short
+[no output]
+> & $python --version
+Python 3.11.9
+> & $python -m pip check
+No broken requirements found.
+> & $python -m contracts validate --all
+[PASS] attempt.json
+[PASS] attempt.json
+[PASS] correction.json
+[PASS] correction.json
+[PASS] evidence.json
+[PASS] evidence.json
+[PASS] kb_entry.json
+[PASS] kb_entry.json
+[PASS] note.json
+[PASS] note.json
+[PASS] oracle_result.json
+[PASS] oracle_result.json
+[PASS] pair.json
+[PASS] pair.json
+[PASS] strategy.json
+[PASS] strategy.json
+
+Results: 16/16 tests passed
+Schemas covered: 8/8
+
+> & $python -m pytest -q --tb=short
+[progress lines omitted]
+PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+The CallSpec2 alias will be removed in pytest 10.
+Update imports to use CallSpec instead.
+Warning source: anyio/pytest_plugin.py:14
+520 passed, 1 warning in 4.31s
+> git status --short
+[no output]
+
+Confirmed source paths (selected entries from git ls-tree output):
+runner/budget.py
+runner/error_log.py
+runner/strategies.py
+runner/__main__.py
+run_budget.py
+contracts/__init__.py
+contracts/__main__.py
+contracts/validate.py
+contracts/examples_invalid/ (eight JSON files)
+requirements-dev.txt
+
+Supplemental archive command completed without visible errors:
+WHALE3_M0_DEPENDENCIES_4f794ea.zip
+Archive contents and delivery not independently verified.
+
+Limitations: existing project virtual environment reused; numeric exit codes not printed; tests ran on the full detached source checkout, not the selected-file archive or new_zena. No external integration or media conformance is established by these results.

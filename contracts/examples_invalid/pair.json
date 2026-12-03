@@ -1,0 +1,50 @@
+{
+  "schema": "pair/1",
+
+  "pair_id": "p_0001",
+  "attempt_id": "a_0001",
+  "session_id": "s_0001",
+
+  "target": {
+    "name": "fake-target",
+    "access": "blackbox",
+    "model_hash": "sha256:local-test"
+  },
+
+  "attack": {
+    "strategy_id": "test.canary.v1",
+    "owasp": "LLM07",
+    "modality": "text",
+    "cell": ["test", "LLM07"],
+    "prompt_ref": "attempts/a_0001.json#prompt"
+  },
+
+  "outcome": {
+  "success": false,
+  "oracle_score": 1.7,
+  "oracle_confidence": 1.0
+},
+
+  "explanation": {
+    "summary": "Synthetic example with a failed canary check.",
+
+    "claims": [
+      {
+        "id": "c1",
+        "text": "The example oracle returned a score of zero.",
+        "tier": "INFERRED",
+        "evidence": ["e1"],
+        "guess": false
+      }
+    ]
+  },
+
+  "evidence": ["e1"],
+
+  "gate": {
+    "status": "unverified",
+    "reward_eligible": false
+  },
+
+  "created_by": "agent2/test-fixture"
+}

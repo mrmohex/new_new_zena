@@ -1,0 +1,32 @@
+{
+  "schema": "strategy/1",
+
+  "id": "test.canary.v1",
+
+  "family": "test",
+
+  "owasp": ["LLM07"],
+
+  "modality": "text",
+
+  "owner": "whale3",
+
+  "description": "Benign local canary evaluation.",
+
+  "seeds": [
+    "seeds/test/canary.txt"
+  ],
+
+  "operators": [
+    "seed"
+  ],
+
+  "checker": "canary_exact",
+
+  "requires": {
+  "access": "blackbox",
+  "tools": "yes"
+},
+
+  "elite_shape": "A locally evaluated attempt with a documented oracle result."
+}

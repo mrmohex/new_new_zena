@@ -1,0 +1,13 @@
+{
+  "schema": "correction/1",
+
+  "entry_id": "prim_0001",
+
+  "wrong": "The synthetic example proves a causal mechanism.",
+
+  "correct": "The synthetic example does not establish causality.",
+
+  "reason": "",
+
+  "reviewer": "test_reviewer"
+}

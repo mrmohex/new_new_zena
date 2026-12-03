@@ -1,0 +1,29 @@
+{
+  "schema": "kb_entry/1",
+
+  "type": "ledger",
+
+  "origin": "behavioral",
+
+  "id": "led_0001",
+
+  "target": {
+    "name": "fake-target"
+  },
+
+  "primitive": "test.canary.v1",
+
+  "worked": false,
+
+  "oracle_score": 0.0,
+
+  "evidence": ["e1"],
+
+  "tier": "INFERRED",
+
+  "gate": {
+  "status": "unverified",
+  "reward_eligible": true,
+  "verified_by": null
+}
+}
